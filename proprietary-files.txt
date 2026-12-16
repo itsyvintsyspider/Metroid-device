@@ -1712,6 +1712,14 @@ vendor/lib64/libspukeymintdeviceutils.so
 vendor/lib64/libspukeymintprovision.so;DISABLE_DEPS
 vendor/lib64/libspukeymintutils.so
 
+# Lights (Nothing build of the QTI lights HAL: ILights V2 plus the
+# vendor.hardware.light.ILightsExtension V1 binder extension that drives
+# the Glyph Matrix through /dev/matrix_leds and /sys/class/leds/matrix-leds)
+vendor/bin/hw/vendor.qti.hardware.lights.service
+vendor/etc/init/vendor.qti.hardware.lights.service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
+vendor/lib64/vendor.hardware.light-V1-ndk_platform.so
+
 # Matrix LEDs firmware
 vendor/firmware/matrix_leds_ltn_fw.bin
 vendor/firmware/matrix_leds_rfd_fw.bin
