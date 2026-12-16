@@ -22,6 +22,26 @@ PRODUCT_SHIPPING_API_LEVEL := 35
 # Platform
 TARGET_BOARD_PLATFORM := sun
 
+# QTI components
+# Vendor-side components whose prebuilts or source builds differ from the
+# stock LA.VENDOR.15.4.0.r1-19500 vendor stay out: adreno, alarm,
+# display, dsprpcd, media and perf ship stock blobs, and wlan, gps,
+# vibrator and nfc would replace Nothing-modified or stock HALs.
+TARGET_COMMON_QTI_COMPONENTS := \
+    audio \
+    av \
+    bt \
+    charging \
+    init \
+    overlay \
+    telephony \
+    usb \
+    wfd
+
+# UFS init (imported by init.qcom.rc; no component installs it)
+PRODUCT_PACKAGES += \
+    init.qti.ufs.rc
+
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
