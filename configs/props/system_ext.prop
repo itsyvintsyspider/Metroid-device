@@ -1,0 +1,22 @@
+# Stock system and system_ext props for this hardware: camera app
+# access to aux cameras, RIL, Bluetooth and LE audio offload
+rild.libpath=/vendor/lib64/libril-qc-hal-qmi.so
+persist.vendor.radio.atfwd.start=true
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.nothing.camera,com.nothing.ois.cal,com.tools.cit,com.tools.runin
+persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.nothing.camera
+ro.camera.notify_nfc=1
+ro.camera.default_app_social_media_parity_enabled=true
+ro.audio.ihaladaptervendorextension_enabled=true
+bluetooth.profile.sap.server.enabled=true
+bluetooth.profile.pbap.sim.enabled=true
+bluetooth.profile.pan.nap.enabled=true
+bluetooth.profile.pan.panu.enabled=true
+bluetooth.hfp.codec_aptx_voice.enabled=true
+bluetooth.hfp.swb.aptx.power_management.enabled=true
+ro.bluetooth.leaudio_offload.supported=true
+bluetooth.device.class_of_device=90,2,12
+persist.bluetooth.leaudio_offload.disabled=false
+persist.bluetooth.leaudio.bypass_allow_list=false
+bluetooth.leaudio.dual_bidirection_swb.supported=true
+persist.bluetooth.leaudio.notify.idle.during.call=true
+bluetooth.core.le.max_number_of_concurrent_connections=10
