@@ -1351,7 +1351,11 @@ vendor/etc/felica/common.cfg
 vendor/etc/felica/mfm.cfg
 vendor/etc/felica/mfs.cfg
 
-# Fingerprint
+# Fingerprint (stock Nothing AIDL service wrapping the Goodix legacy module;
+# reports UDFPS location 630,2547 and drives fp HBM through disp_param)
+vendor/bin/hw/vendor.nothing.hardware.biometrics.fingerprint-service
+vendor/etc/init/vendor.nothing.hardware.biometrics.fingerprint-service.rc
+vendor/etc/vintf/manifest/vendor.nothing.hardware.biometrics.fingerprint-service.xml
 vendor/lib64/hw/fingerprint.default.so
 vendor/lib64/libgf_hal.so;DISABLE_DEPS;DISABLE_CHECKELF
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.so
@@ -2729,3 +2733,11 @@ vendor/etc/camera/filter/chrome/filter_effect3.vs
 vendor/etc/camera/filter/chrome/params.json
 vendor/etc/camera/filter/disco/disco-lut.png
 vendor/etc/camera/filter/disco/disco.png
+
+# Face unlock (Nothing AIDL IFace with SenseTime models built into the lib;
+# opens the front camera through the vendor camera NDK)
+vendor/bin/hw/android.hardware.biometrics.face-service.noth
+vendor/etc/init/android.hardware.biometrics.face-service.noth.rc
+vendor/etc/license.lic
+vendor/etc/vintf/manifest/android.hardware.biometrics.face-service.noth.xml
+vendor/lib64/libstfaceunlockppl.so

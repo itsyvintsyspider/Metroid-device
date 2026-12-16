@@ -47,6 +47,11 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/init/fstab.default:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.default \
     $(DEVICE_PATH)/init/fstab.default:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.default
 
+# Biometrics
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.biometrics.face.xml \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
+
 # Init
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/init/init.nt_product.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.nt_product.rc \
