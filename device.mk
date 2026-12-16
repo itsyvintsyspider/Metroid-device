@@ -123,6 +123,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(foreach sku,EEA IND JPN TUR,$(DEVICE_PATH)/configs/props/sku/build_$(sku).prop:$(TARGET_COPY_OUT_ODM)/etc/build_$(sku).prop)
 
+# Nothing framework API used by the stock Nothing apps
+PRODUCT_BOOT_JARS += \
+    nothing-fwk
+
+PRODUCT_PACKAGES += \
+    nothing-fwk
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
