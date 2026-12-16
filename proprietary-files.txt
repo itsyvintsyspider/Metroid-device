@@ -2180,6 +2180,13 @@ vendor/lib64/libsnsutils.so
 vendor/lib64/libssc_default_listener.so
 vendor/lib64/sensors.qsh.so
 
+# Sensor extension (Nothing ISensorExtension: proximity calibration and
+# sensor health hooks used by the system side)
+vendor/bin/hw/vendor.noth.hardware.sensor.sensor_extension-service
+vendor/etc/init/vendor.noth.hardware.sensor.sensor_extension-service.rc
+vendor/etc/vintf/manifest/vendor.noth.hardware.sensor.sensor_extension-service.xml
+vendor/lib64/vendor.noth.hardware.sensor.sensor_extension-V1-ndk_platform.so
+
 # Sensors configs
 vendor/etc/sensors/config/bonito_bu52053nvx_0.json
 vendor/etc/sensors/config/bonito_ccd_base.json
@@ -2741,3 +2748,8 @@ vendor/etc/init/android.hardware.biometrics.face-service.noth.rc
 vendor/etc/license.lic
 vendor/etc/vintf/manifest/android.hardware.biometrics.face-service.noth.xml
 vendor/lib64/libstfaceunlockppl.so
+
+# Protobuf 21.12 vendor copies (needed by sensors, location, QSEE and camera
+# blobs; AOSP 17 no longer builds the versioned libraries)
+vendor/lib64/libprotobuf-cpp-full-21.12.so
+vendor/lib64/libprotobuf-cpp-lite-21.12.so
