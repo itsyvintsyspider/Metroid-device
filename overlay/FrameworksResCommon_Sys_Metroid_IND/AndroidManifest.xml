@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="android.overlay.common.metroid.ind">
+    <overlay android:isStatic="true" android:priority="400" android:requiredSystemPropertyName="ro.boot.hardware.sku" android:requiredSystemPropertyValue="IND" android:targetPackage="android" />
+</manifest>

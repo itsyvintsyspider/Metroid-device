@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="fingerprint_acquired_vendor">
+        <item />
+        <item>WAIT_FINGER_INPUT</item>
+        <item>FINGER_DOWN</item>
+        <item>FINGER_UP</item>
+        <item>Emelje fel az ujját</item>
+        <item>"Igazítsa az ujját
+Igazítsa kissé az ujját másik oldal rögzítéséhez."</item>
+        <item>"Már mentett ujjlenyomat
+Egy hasonló ujjlenyomat már el van mentve. Kérjük, próbálja újra másik ujjával."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+        <item>"Érvénytelen ujj
+Az érzékelt ujjlenyomat nem használható a feloldáshoz, kérjük, próbálja meg újra. Ha ez a hiba továbbra is fennáll, kérjük, forduljon az ügyfélszolgálathoz."</item>
+    </string-array>
+</resources>

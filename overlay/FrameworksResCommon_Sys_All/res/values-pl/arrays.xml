@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="fingerprint_acquired_vendor">
+        <item />
+        <item>WAIT_FINGER_INPUT</item>
+        <item>FINGER_DOWN</item>
+        <item>FINGER_UP</item>
+        <item>Podnieś palec</item>
+        <item>"Przesuń palec
+Lekko przesuń palec, aby zarejestrować inną stronę."</item>
+        <item>"Odcisk palca już zapisany
+Podobny odcisk palca jest już zapisany. Proszę spróbować ponownie z innym palcem."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+        <item>"Nieprawidłowy odcisk palca
+Wykryty odcisk palca nie może zostać użyty do odblokowania, spróbuj ponownie Jeśli błąd będzie się powtarzać, skontaktuj się z obsługą klienta."</item>
+    </string-array>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="fingerprint_acquired_vendor">
+        <item />
+        <item>WAIT_FINGER_INPUT</item>
+        <item>FINGER_DOWN</item>
+        <item>FINGER_UP</item>
+        <item>Zvedněte prst</item>
+        <item>"Změňte polohu prstu
+Mírnou změnou polohy prstu umožněte sejmutí z jiné strany."</item>
+        <item>"Otisk prstu je již uložen
+Podobný otisk prstu je již uložen. Zkuste to znovu s jiným prstem."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+        <item>"Neplatný prst
+Zjištěný otisk prstu nelze použít k odemykání. Zkuste to znovu. Pokud problém trvá, obraťte se na podporu zákazníků."</item>
+    </string-array>
+</resources>

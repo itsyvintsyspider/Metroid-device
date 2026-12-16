@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="fingerprint_acquired_vendor">
+        <item />
+        <item>WAIT_FINGER_INPUT</item>
+        <item>FINGER_DOWN</item>
+        <item>FINGER_UP</item>
+        <item>Lyft fingret</item>
+        <item>"Justera fingret
+Justera fingret något för att registrera en annan sida."</item>
+        <item>"Fingeravtrycket har redan sparats
+Ett liknande fingeravtryck har redan sparats. Försök igen med ett annat finger."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+        <item>"Ogiltigt finger
+Det identifierade fingeravtrycket kunde inte användas för att låsa upp enheten. Försök igen. Kontakta kundsupport om felet kvarstår."</item>
+    </string-array>
+</resources>

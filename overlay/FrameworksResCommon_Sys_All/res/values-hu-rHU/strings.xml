@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="fingerprint_acquired_imager_dirty">"Szennyeződés észlelése
+Tisztítsa meg az ujját vagy a képernyőt."</string>
+    <string name="fingerprint_acquired_insufficient">"Fedje le az érzékelőt
+Takarja el az ujjával a teljes érzékelőt, amikor megérinti."</string>
+    <string name="fingerprint_acquired_partial">"Fedje le az érzékelőt
+Takarja el az ujjával a teljes érzékelőt, amikor megérinti."</string>
+    <string name="fingerprint_acquired_too_fast">"Tartsa lenyomva tovább
+Tartsa az ujját az érzékelőn, amíg rezgést nem érez."</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="fingerprint_acquired_vendor">
+        <item />
+        <item>WAG_VINGERINVOER</item>
+        <item>VINGERSKUIF_AF</item>
+        <item>VINGERSKUIF_OP</item>
+        <item>Tel jou vinger op</item>
+        <item>"Verstel jou vinger
+Verstel jou vinger 'n bietjie om 'n ander kant op te neem."</item>
+        <item>"Vingerafdruk reeds gestoor
+'n Soortgelyke vingerafdrik reeds gestoor. Probeer weer met 'n ander vinger."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+        <item>"Ongeldige vinger
+Die vingerafdruk kon nie gebruik word vir ontsluting nie, probeer asseblief weer indien hierdie fout voortgaan, kontak kliëntediens asseblief."</item>
+    </string-array>
+</resources>
