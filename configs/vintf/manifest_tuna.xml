@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: Afnaan Shifau
+    SPDX-License-Identifier: Apache-2.0
+
+    Vendor SKU "tuna" (ro.boot.product.vendor.sku). Matches stock NOS 5.0:
+    Metroid uses ST NFC and a plain gatekeeper, not CLO's NXP NFC + eSE1.
+-->
+<manifest version="1.0" type="device" target-level="202404">
+    <hal format="aidl">
+        <name>android.hardware.gatekeeper</name>
+        <fqname>IGatekeeper/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.nfc</name>
+        <fqname>INfc/default</fqname>
+    </hal>
+</manifest>

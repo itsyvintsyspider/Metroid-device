@@ -114,6 +114,15 @@ BOARD_AVB_VBMETA_VENDOR_ALGORITHM := SHA256_RSA2048
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX := $(PLATFORM_SECURITY_PATCH_TIMESTAMP)
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX_LOCATION := 4
 
+# VINTF
+# Vendor SKU comes from ro.boot.product.vendor.sku (tuna on Metroid),
+# ODM SKU from ro.boot.product.hardware.sku (EEA, IND, JPN, TUR).
+DEVICE_MANIFEST_SKUS := tuna
+DEVICE_MANIFEST_TUNA_FILES := $(DEVICE_PATH)/configs/vintf/manifest_tuna.xml
+ODM_MANIFEST_SKUS := JPN
+ODM_MANIFEST_JPN_FILES := $(DEVICE_PATH)/configs/vintf/manifest_JPN.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/framework_compatibility_matrix.xml
+
 # Platform (TARGET_BOARD_PLATFORM lives in device.mk for qcom common)
 BOARD_USES_QCOM_HARDWARE := true
 
