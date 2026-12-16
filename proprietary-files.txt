@@ -1539,7 +1539,8 @@ system_ext/etc/permissions/google-lens-permissions.xml
 system_ext/etc/permissions/privapp-permissions-NTCamera.xml
 system_ext/lib64/libencoderjpeg_jni.so
 system_ext/lib64/libofflineproc_jni.so
-system_ext/priv-app/NTCamera/NTCamera.apk;PRESIGNED;OVERRIDES=Camera2,Aperture
+# Platform-signed on stock (hidden APIs, signature permissions): re-sign
+system_ext/priv-app/NTCamera/NTCamera.apk;OVERRIDES=Camera2
 vendor/etc/richtapresources/NT_camera_photo.he
 vendor/etc/richtapresources/NT_camera_zoom.he
 vendor/etc/richtapresources/strong/NT_camera_photo.he
@@ -2686,3 +2687,45 @@ system_ext/priv-app/NothingGlyph/NothingGlyph.apk;PRESIGNED
 product/app/Leveler/Leveler.apk;PRESIGNED
 product/app/Magicball/Magicball.apk;PRESIGNED
 product/app/NothingToy/NothingToy.apk;PRESIGNED
+
+# NTCamera additions for NOS 5.0
+# Public native libs NTCamera loads through vendor/etc/public.libraries.txt
+vendor/lib64/libaipasserbysegmentation.arcsoft.so
+vendor/lib64/libaiphotoeraser.arcsoft.so
+vendor/lib64/libarcsoft_Anti_EyeGlass_Reflection.so
+vendor/lib64/libarcsoft_Anti_Glass_Reflection.so
+vendor/lib64/libcameradecision.so
+vendor/lib64/libflare_reduction.arcsoft.so
+vendor/lib64/libscenesegmentation.arcsoft.so
+# Camera provider: offline camera, AON and feature2 reprocess dependencies
+vendor/lib64/libextensionpluginmodule.so
+vendor/lib64/vendor.qti.hardware.camera.aon-V2-ndk.so
+vendor/lib64/vendor.qti.hardware.camera.offlinecamera-V2-ndk.so
+# CamX/CHI nodes and config new in NOS 5.0
+vendor/etc/camera/CameraHWConfiguration.config
+vendor/lib64/camera/node/com.nothing.node.filtereditor.so
+vendor/lib64/com.qti.stats.awbsimulationwrapper.so
+# Camera filters new in NOS 5.0
+vendor/etc/camera/filter/amber/config.json
+vendor/etc/camera/filter/amber/content.json
+vendor/etc/camera/filter/amber/effect_content.json
+vendor/etc/camera/filter/amber/filter.png
+vendor/etc/camera/filter/amber/filter_effect3.fs
+vendor/etc/camera/filter/amber/filter_effect3.vs
+vendor/etc/camera/filter/amber/params.json
+vendor/etc/camera/filter/analog/config.json
+vendor/etc/camera/filter/analog/content.json
+vendor/etc/camera/filter/analog/effect_content.json
+vendor/etc/camera/filter/analog/filter.png
+vendor/etc/camera/filter/analog/filter_effect3.fs
+vendor/etc/camera/filter/analog/filter_effect3.vs
+vendor/etc/camera/filter/analog/params.json
+vendor/etc/camera/filter/chrome/config.json
+vendor/etc/camera/filter/chrome/content.json
+vendor/etc/camera/filter/chrome/effect_content.json
+vendor/etc/camera/filter/chrome/filter.png
+vendor/etc/camera/filter/chrome/filter_effect3.fs
+vendor/etc/camera/filter/chrome/filter_effect3.vs
+vendor/etc/camera/filter/chrome/params.json
+vendor/etc/camera/filter/disco/disco-lut.png
+vendor/etc/camera/filter/disco/disco.png
