@@ -14,9 +14,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/vabc_features.m
 # Dalvik heap (stock values match the 6 GiB xhdpi profile)
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
-# API levels (launched on Android 15, vendor frozen at 202404)
-BOARD_SHIPPING_API_LEVEL := 35
-BOARD_API_LEVEL := 202404
+# API levels (launched on Android 15, vendor frozen at 202404). The build
+# owns BOARD_API_LEVEL; ro.board.api_level is pinned in vendor.prop.
+BOARD_SHIPPING_API_LEVEL := 202404
 PRODUCT_SHIPPING_API_LEVEL := 35
 
 # Platform
