@@ -114,6 +114,9 @@ BOARD_AVB_VBMETA_VENDOR_ALGORITHM := SHA256_RSA2048
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX := $(PLATFORM_SECURITY_PATCH_TIMESTAMP)
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX_LOCATION := 4
 
+# Properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/configs/props/odm.prop
+
 # VINTF
 # Vendor SKU comes from ro.boot.product.vendor.sku (tuna on Metroid),
 # ODM SKU from ro.boot.product.hardware.sku (EEA, IND, JPN, TUR).

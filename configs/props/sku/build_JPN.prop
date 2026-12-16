@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Afnaan Shifau
+# SPDX-License-Identifier: Apache-2.0
+#
+# Region SKU JPN product names, as stock. Fingerprints are left to the build.
+
+ro.product.odm.name=MetroidJPN
+ro.product.vendor.name=MetroidJPN

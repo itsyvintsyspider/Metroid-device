@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Afnaan Shifau
+# SPDX-License-Identifier: Apache-2.0
+#
+# Region SKU IND product names, as stock. Fingerprints are left to the build.
+
+ro.product.odm.name=MetroidIND
+ro.product.vendor.name=MetroidIND

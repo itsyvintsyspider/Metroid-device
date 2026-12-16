@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Afnaan Shifau
+# SPDX-License-Identifier: Apache-2.0
+#
+# Region SKU EEA product names, as stock. Fingerprints are left to the build.
+
+ro.product.odm.name=MetroidEEA
+ro.product.vendor.name=MetroidEEA

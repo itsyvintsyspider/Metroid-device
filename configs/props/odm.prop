@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: Afnaan Shifau
+# SPDX-License-Identifier: Apache-2.0
+
+# Region SKU (ro.boot.hardware.sku: EEA, IND, JPN, TUR; unset = global)
+import /odm/etc/build_${ro.boot.hardware.sku}.prop

@@ -53,6 +53,10 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/init/init.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.target.rc \
     $(DEVICE_PATH)/init/ueventd.Metroid.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc
 
+# Region SKUs
+PRODUCT_COPY_FILES += \
+    $(foreach sku,EEA IND JPN TUR,$(DEVICE_PATH)/configs/props/sku/build_$(sku).prop:$(TARGET_COPY_OUT_ODM)/etc/build_$(sku).prop)
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
