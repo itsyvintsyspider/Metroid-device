@@ -1,0 +1,2 @@
+# Nothing offline post-processing service, hosted by cameraserver
+media.offline                             u:object_r:cameraserver_service:s0

@@ -148,3 +148,8 @@ BOARD_AVB_BOOT_ROLLBACK_INDEX_LOCATION := 3
 
 # Inherit the proprietary files
 -include vendor/nothing/Metroid/BoardConfigVendor.mk
+
+# SELinux
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
+
