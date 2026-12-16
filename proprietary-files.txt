@@ -2855,3 +2855,7 @@ vendor/etc/audio/sku_tuna_qssi/audio_policy_volumes.xml
 vendor/etc/vintf/manifest/audioeffectservice_qti.xml
 vendor/etc/vintf/manifest/manifest_audiocorehal_default.xml
 vendor/lib64/vendor.qti.hardware.pal-V1-ndk.so
+
+# Nothing audio effects (system uid: drives the HAL EQ presets through
+# setParameters, so it is re-signed with the platform key)
+system/priv-app/NothingAudioEffectService/NothingAudioEffectService.apk
