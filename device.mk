@@ -47,6 +47,12 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/init/fstab.default:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.default \
     $(DEVICE_PATH)/init/fstab.default:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/fstab.default
 
+# Init
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/init/init.nt_product.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.nt_product.rc \
+    $(DEVICE_PATH)/init/init.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.target.rc \
+    $(DEVICE_PATH)/init/ueventd.Metroid.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
