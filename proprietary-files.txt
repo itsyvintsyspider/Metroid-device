@@ -1729,9 +1729,7 @@ vendor/lib64/vendor.hardware.light-V1-ndk_platform.so
 vendor/firmware/matrix_leds_ltn_fw.bin
 vendor/firmware/matrix_leds_rfd_fw.bin
 
-# Media
-system_ext/lib64/libmmosal.so
-system_ext/lib64/libmmparser_lite.so
+# Media (system_ext libmmosal/libmmparser_lite come from the common av component)
 vendor/bin/hw/qconfigservice
 vendor/bin/hw/vendor.qti.media.c2@1.0-service
 vendor/bin/hw/vendor.qti.media.c2audio@1.0-service
