@@ -465,17 +465,14 @@ PRODUCT_PACKAGES += \
 
 # QTI Components
 TARGET_COMMON_QTI_COMPONENTS := \
-    alarm \
     audio \
     bt \
-    display \
     gps \
     overlay \
     perf \
     telephony \
     usb \
-    wfd \
-    wlan
+    wfd
 
 TARGET_USE_AIDL_QTI_BT_AUDIO := true
 

@@ -1071,18 +1071,6 @@ vendor/lib64/libwms.so
 vendor/lib64/libwqe.so
 vendor/lib64/libxml.so
 vendor/lib64/vendor.libmwqemiptablemgr.so
-vendor/lib64/vendor.qti.data.factoryservice-V1-ndk.so
-vendor/lib64/vendor.qti.data.mwqemaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.cacertaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.flowaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.lceaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.qmiaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so
 
 # Configstore
 vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore-service
@@ -1138,8 +1126,6 @@ vendor/etc/init/vendor.qti.diag.rc
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/lib64/libdiag.so
 vendor/lib64/libdiagatbparser.so
-vendor/lib64/vendor.qti.diaghal-V1-ndk.so
-vendor/lib64/vendor.qti.diaghal@1.0.so
 
 # Display configurations
 vendor/etc/display/qdcm_calib_data_rm692j0_amoled_fhd+_120hz_cmd_mode_dsi_boe_panel_with_DSC.json
@@ -1237,12 +1223,10 @@ vendor/bin/vendor.dpmd
 vendor/etc/dpm_vndr/vendor.dpm.conf
 vendor/etc/init/vendor.dpmd.rc
 vendor/etc/vintf/manifest/dpm-saidl.xml
-vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so
 vendor/lib64/vendor.libdpmctmgr.so
 vendor/lib64/vendor.libdpmfdmgr.so
 vendor/lib64/vendor.libdpmframework.so
 vendor/lib64/vendor.libdpmtcm.so
-vendor/lib64/vendor.qti.hardware.dpmaidlservice-V1-ndk.so
 
 # DSP
 vendor/bin/dspservice
@@ -1284,7 +1268,6 @@ vendor/bin/embmsslServer
 vendor/etc/init/init.embmssl_server.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.embmssl.xml
 vendor/lib64/libembmsservice.so
-vendor/lib64/vendor.qti.hardware.embmsslaidl-V2-ndk.so
 
 # Euicc
 product/priv-app/EuiccGoogle/EuiccGoogle.apk;REQUIRED=privapp-permissions-google-euicc
@@ -1640,17 +1623,8 @@ vendor/lib64/lib-rtpcommon.so
 vendor/lib64/lib-rtpcore.so
 vendor/lib64/lib-rtpsl.so
 vendor/lib64/librcc.so
-vendor/lib64/vendor.qti.ImsRtpService-V1-ndk.so
 vendor/lib64/vendor.qti.ImsRtpService-aidl-Impl.so
 vendor/lib64/vendor.qti.hardware.radio.ims-V16-ndk.so
-vendor/lib64/vendor.qti.ims.callcapabilityaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.configaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.connectionaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.factoryaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.imscmaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.rcssipaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.rcsuceaidlservice-V1-ndk.so
-vendor/lib64/vendor.qti.ims.uceaidlservice-V1-ndk.so
 
 # Init
 vendor/bin/init.class_main.sh
@@ -1805,7 +1779,6 @@ vendor/lib64/libnicm_vh.so
 
 # Pasrmanager
 vendor/lib64/libpasrutils.so
-vendor/lib64/vendor.qti.memory.pasrmanager-V1-ndk.so
 vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
 vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
 
@@ -1838,8 +1811,6 @@ vendor/etc/init/init.qccvendor.rc
 vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml
 vendor/lib64/libqcc_file_agent.so
 vendor/lib64/libqcc_sdk.so
-vendor/lib64/vendor.qti.qccsyshal_aidl-V1-ndk.so
-vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so
 vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so
 
 # QCV
@@ -1851,7 +1822,6 @@ vendor/etc/seccomp_policy/qesdk.policy
 vendor/etc/seccomp_policy/qesdksec.policy
 vendor/lib64/libqesdk2_0.so
 vendor/lib64/libqesdoem_query_sys.so
-vendor/lib64/libqti-qesdk-secure.so
 vendor/lib64/vendor.qti.qesdhal-impl.so
 vendor/lib64/vendor.qti.qesdhal@1.0.so
 vendor/lib64/vendor.qti.qesdhal@1.1.so
@@ -2097,10 +2067,7 @@ vendor/lib64/qtiPeripheralMgr.so
 vendor/lib64/qtiril-utils.so
 vendor/lib64/qtiwakelock.so
 vendor/lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.connectionfactory-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.data.dataactivity-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.data.iwlandata-V2-ndk.so
-vendor/lib64/vendor.qti.hardware.data.ka-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.am-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.atfwd-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.common-V1-ndk.so
@@ -2329,7 +2296,6 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml
 vendor/lib64/libminkdescriptor.so
 vendor/lib64/libminkipcbinder_vendor.so
 vendor/lib64/libminksocket_vendor.so
-vendor/lib64/vendor.qti.hardware.minkipcbinder-V1-ndk.so
 
 # SSR
 vendor/bin/ssr_diag
@@ -2356,7 +2322,6 @@ vendor/etc/init/android.hardware.thermal-service.qti.rc
 vendor/etc/init/init_thermal-engine-v2.rc
 vendor/etc/thermal-engine.conf
 vendor/etc/vintf/manifest/android.hardware.thermal-service.qti.xml
-vendor/lib64/liblmthermallistner.so
 vendor/lib64/libthermalclient.so
 
 # Time services
@@ -2681,3 +2646,11 @@ system_ext/priv-app/NothingGlyph/NothingGlyph.apk;PRESIGNED
 product/app/Leveler/Leveler.apk;PRESIGNED
 product/app/Magicball/Magicball.apk;PRESIGNED
 product/app/NothingToy/NothingToy.apk;PRESIGNED
+
+# Power off alarm and Wi-Fi learner (stock builds; the common QTI alarm and
+# wlan components ship other builds of the same vendor blobs)
+system_ext/app/PowerOffAlarm/PowerOffAlarm.apk
+vendor/bin/wifilearner
+vendor/etc/init/vendor.qti.hardware.wifi.wifilearner-service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.wifi.wifilearner-service.xml
+vendor/lib64/vendor.qti.hardware.wifi.wifilearner-V1-ndk.so
