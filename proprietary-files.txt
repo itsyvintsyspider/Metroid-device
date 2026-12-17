@@ -751,10 +751,8 @@ vendor/lib64/libqll.so
 vendor/lib64/libqllengine.so
 vendor/lib64/libqsegnet.so
 vendor/lib64/libqshcamera.so
-vendor/lib64/librender_lib.so
 vendor/lib64/libsfeShiftExtrapolation.so
 vendor/lib64/libsiminputgenutil.so
-vendor/lib64/libstmobile_effect.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libtfestriping.so
 vendor/lib64/libtriplecam_optical_zoom_control.so
@@ -1554,12 +1552,10 @@ vendor/etc/init/init.ntf.rc
 vendor/bin/hw/vendor.noth.hardware.camera-service
 vendor/etc/init/vendor.noth.hardware.camera-service.rc
 vendor/etc/vintf/manifest/com.nothing.camera.postproc-impl.xml
-vendor/etc/vintf/manifest/vendor.noth.hardware.camera-service.xml
 
 # Nothing Camera Libraries
 vendor/lib64/com.nothing.camera.postproc-V1-ndk_platform.so
 vendor/lib64/com.nothing.camera.postproc@1.0-service-impl.so;DISABLE_DEPS
-vendor/lib64/libffavc.so
 vendor/lib64/libiccprofile.so
 vendor/lib64/libntcamallocator.so
 vendor/lib64/libntcamcommonutils.so
@@ -2134,20 +2130,11 @@ vendor/lib64/hw/libEseUtils.so
 vendor/lib64/libGPMTEEC_vendor.so
 vendor/lib64/libGPQeSE.so
 vendor/lib64/libGPTEE_vendor.so
-vendor/lib64/libesesbprovision.so
 vendor/lib64/libjc_weaver_transport.so
 
 # Secureprocessor
-vendor/bin/hw/vendor.qti.hardware.secureprocessor
-vendor/etc/init/vendor.qti.hardware.secureprocessor.rc
-vendor/etc/vintf/manifest/vendor.qti.hardware.secureprocessor.xml
-vendor/lib64/vendor.qti.hardware.secureprocessor.common-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.common-helper.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.config-V1-ndk.so
-vendor/lib64/vendor.qti.hardware.secureprocessor.device-V1-ndk.so
 
 # Sensors
-vendor/bin/hw/vendor.qti.hardware.sensorscalibrate-service
 vendor/bin/init.qcom.sensors.sh
 vendor/bin/qsap_dcfd
 vendor/bin/qsap_sensors
@@ -2156,12 +2143,10 @@ vendor/bin/sscrpcd
 vendor/etc/init/dcfd.rc
 vendor/etc/init/init.vendor.sensors.rc
 vendor/etc/init/vendor.qsap.sensors.rc
-vendor/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc
 vendor/etc/init/vendor.sensors.qti.rc
 vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/seccomp_policy/qsap_dcfd.policy
 vendor/etc/seccomp_policy/qsap_sensors.policy
-vendor/etc/vintf/manifest/vendor.qti.hardware.sensorscalibrate.xml
 vendor/lib64/libDcfHalFramework.so
 vendor/lib64/libDcfHalLogger.so
 vendor/lib64/libSensorsInterface.so
@@ -2182,7 +2167,6 @@ vendor/lib64/libsnsdiaglog.so
 vendor/lib64/libsnsutils.so
 vendor/lib64/libssc_default_listener.so
 vendor/lib64/sensors.qsh.so
-vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
 # Sensors configs
 vendor/etc/sensors/config/bonito_bu52053nvx_0.json
@@ -2274,10 +2258,6 @@ vendor/etc/sensors/config/pakala_tmd3765_0.json
 vendor/etc/sensors/config/pakala_vertigo_lsm6dso_0.json
 vendor/etc/sensors/config/pakala_vertigo_lsm6dso_1.json
 vendor/etc/sensors/config/pakala_vertigo_mmc56x3x_0.json
-vendor/etc/sensors/config/qrd_icm536xx_0.json
-vendor/etc/sensors/config/qrd_och191x_0.json
-vendor/etc/sensors/config/qrd_ois_manager.json
-vendor/etc/sensors/config/qrd_stk6b1x_0.json
 vendor/etc/sensors/config/qsh_ble.json
 vendor/etc/sensors/config/qsh_camera_common.json
 vendor/etc/sensors/config/qsh_camera_common_sm8735.json
@@ -2441,7 +2421,6 @@ vendor/firmware/vpu35_4v.mbn
 vendor/firmware/vpu35_4v_unsigned.mbn
 
 # Widevine DRM
-vendor/apex/com.google.android.widevine-12498615.apex
 vendor/etc/vintf/manifest/android.hardware.drm-service.xml
 
 # WiFi
