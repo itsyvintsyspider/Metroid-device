@@ -1,0 +1,10 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+// Linked to hardware/qcom-caf/sm8750/Android.bp by the beans. The sm8750
+// HAL projects import this namespace. AOSPA builds the QTI display
+// interfaces in the root namespace, so it needs no imports.
+//
+
+soong_namespace {
+}
