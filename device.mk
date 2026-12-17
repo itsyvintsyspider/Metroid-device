@@ -455,7 +455,7 @@ PRODUCT_COPY_FILES += \
 
 # PowerShare
 PRODUCT_PACKAGES += \
-    vendor.lineage.powershare-service
+    vendor.aospa.powershare-service
 
 # QSPA
 PRODUCT_PACKAGES += \
