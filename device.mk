@@ -535,8 +535,7 @@ PRODUCT_PACKAGES += \
     libaudioroute-v34 \
     libtinyxml2-v34 \
     libprocessgroup.vendor \
-    libaudioutils_shim \
-    libofflineproc_shim
+    libaudioutils_shim
 
 # Shipping API level
 BOARD_SHIPPING_API_LEVEL := 202404
