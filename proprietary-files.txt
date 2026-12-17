@@ -2489,7 +2489,7 @@ vendor/lib64/libaacvibrator.so
 vendor/lib64/libawlccvibrator.so
 vendor/lib64/libics_haptic.so
 vendor/lib64/libqtivibratoreffect.so
-vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
+vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so;MODULE_SUFFIX=-stock
 vendor/lib64/vendor.qti.hardware.vibrator.impl.so
 vendor/lib64/vendor.qti.hardware.vibratorCL.impl.so
 vendor/lib64/vendor.qti.hardware.vibratorOL.impl.so

@@ -17,6 +17,18 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 
+# AOSPA builds its own vendor.aac.hardware.richtap.vibrator interface with a
+# different V1 hash than the one the stock vibrator service was built with.
+# Ship the stock library under a distinct module name; the file is unchanged.
+def lib_fixup_stock_richtap(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}-stock' if partition in ['odm', 'vendor'] else lib
+
+
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    ('vendor.aac.hardware.richtap.vibrator-V1-ndk_platform',): lib_fixup_stock_richtap,
+}
+
 namespace_imports = [
     'device/nothing/Metroid',
     'hardware/qcom-caf/sm8750',
