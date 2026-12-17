@@ -228,10 +228,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-V1-ndk.vendor \
     libgatekeeper.vendor
 
-# Glyph Matrix
-PRODUCT_PACKAGES += \
-    GlyphMatrixSettings
-
 # Graphics
 PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-V1-ndk.vendor \
@@ -340,9 +336,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.hardware_keystore_V3.xml
 
-# Lights
+# Lights (stock Glyph lights service ships as a blob)
 PRODUCT_PACKAGES += \
-    android.hardware.lights-service.nothing
+    vendor.hardware.light-V1-java
 
 # Media
 PRODUCT_PACKAGES += \
@@ -579,10 +575,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vndservice \
     vndservicemanager
-
-# Vibrator
-PRODUCT_PACKAGES += \
-    android.hardware.vibrator-service.nothing
 
 # Verified boot
 PRODUCT_COPY_FILES += \

@@ -1,0 +1,3 @@
+# Stock Glyph apps (NothingGlyph, GlyphNotification, NtThirdParty) run as
+# system_app and drive the Glyph Matrix through ILightsExtension.
+hal_client_domain(system_app, hal_light)

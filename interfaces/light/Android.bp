@@ -1,0 +1,24 @@
+//
+// SPDX-FileCopyrightText: Afnaan Shifau
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Client side only: the server is the stock vendor HAL, which links its own
+// vendor.hardware.light-V1-ndk_platform.so blob.
+aidl_interface {
+    name: "vendor.hardware.light",
+    srcs: ["vendor/hardware/light/*.aidl"],
+    stability: "vintf",
+    owner: "nothing",
+    backend: {
+        java: {
+            platform_apis: true,
+        },
+        cpp: {
+            enabled: false,
+        },
+        ndk: {
+            enabled: false,
+        },
+    },
+}
