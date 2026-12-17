@@ -1,12 +1,20 @@
 //
-// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-FileCopyrightText: Afnaan Shifau
 // SPDX-License-Identifier: Apache-2.0
 //
 
+// The com.nothing.* framework API that stock NOS apps link against. On stock
+// it lives in framework.jar and nt-framework.jar, so it goes on the boot
+// classpath here too.
 java_library {
     name: "nothing-fwk",
     installable: true,
+    platform_apis: true,
     srcs: [
         "src/**/*.java",
+        "src/**/*.aidl",
     ],
+    aidl: {
+        local_include_dirs: ["src"],
+    },
 }
